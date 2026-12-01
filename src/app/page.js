@@ -1,6 +1,6 @@
-import Hero from "../../components/Hero";
-import SkillCard from "../../components/SkillCard";
-import Kartu from "../../components/Kartu";
+import Hero from "./components/Hero";
+import SkillCard from "./components/SkillCard";
+import Kartu from "./components/Kartu";
 
 const skills = [
   { nama: "HTML", level: "Menengah" },
@@ -34,7 +34,7 @@ export default function Home() {
 
       {/* BAGIAN HERO */}
       <Hero
-        nama="Iffah fandantya anggara putri"
+        nama="Iffah fandantya anggara"
         tagline="Siswa kelas X SMK, calon Junior Web Developer di Kelas Industri UBIG."
       />
 
